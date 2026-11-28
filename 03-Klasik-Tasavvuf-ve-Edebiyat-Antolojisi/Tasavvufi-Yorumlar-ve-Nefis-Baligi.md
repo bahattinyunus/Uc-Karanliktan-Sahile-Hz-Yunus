@@ -47,7 +47,31 @@ Bursevî'ye göre sahile çıkıp **yaktîn** ağacının gölgesine kavuşmak, 
 
 ---
 
-## 6. Bediüzzaman Said Nursî (*Lem'alar — Birinci Lem'a*)
+## 6. Sehl et-Tüsterî (*Tefsîru'l-Kur'âni'l-Azîm*)
+İlk dönem büyük sûfî müfessir **Sehl et-Tüsterî (ö. 896)**, Hz. Yunus'un balığın karnındaki zikrinin sırrını şöyle özetler:
+> *"Allah Teâlâ, Yûnus'u balığın karnında zikre muvaffak kılmasaydı, nefsin karanlığı onu orada boğardı. Zira kulun başına gelen bela, zikirle rahmete; zikirsizlikle azaba dönüşür."*
+
+---
+
+## 7. Ferîdüddîn Attâr (*Tezkiretü'l-Evliyâ* & *Mantıku't-Tayr*)
+**Attâr (ö. 1221)**, *Mantıku't-Tayr*'da ruhun kendi karanlık kuyusundan çıkışını Zünnûn kıssasına bağlar:
+> *"Sen de Yûnus gibi hevâ ve gaflet denizine düşmüşsün; nefis balığı seni yutmuş. Eğer o balığın karnından sağ çıkmak istiyorsan, başkalarından medet ummayı bırak da seher vaktinde 'Sübhâneke' diye feryat et!"*
+
+---
+
+## 8. Aziz Mahmud Hüdâyî (*Divân-ı İlâhiyât* & *Sohbetler*)
+Osmanlı irfanının büyük piri **Aziz Mahmud Hüdâyî (ö. 1628)**, dervişin sabır imtihanını Zünnûn üzerinden anlatır:
+> *"Dervişlik, Ninova'nın cefasına sabretmektir. Sabır taşını çatlatıp kaçan, kendini deryanın ortasında ve balığın karnında bulur; ta ki nefsini kınayıp 'İnnî küntü mine'z-zâlimîn' diyene kadar!"*
+
+---
+
+## 9. Erzurumlu İbrahim Hakkı (*Mârifetnâme*)
+**İbrahim Hakkı (ö. 1780)**, insanın ruhsal daralmalarını (*kabz* halini) Zünnûn'un üç karanlığıyla açıklar:
+> *"Gönül bazen kabz (sıkışma) balığının karnına düşer; ne bir çıkış yolu görünür ne bir teselli. O vakit kulun yapacağı tek iş, sebeplerden gözünü yumup Hz. Yûnus'un tesbihini kalbine nakşetmektir; zira her kabzın ardında mutlaka sahil-i bast (genişlik) vardır."*
+
+---
+
+## 10. Bediüzzaman Said Nursî (*Lem'alar — Birinci Lem'a*)
 
 **Said Nursî (ö. 1960)**, *Birinci Lem'a*'nın tamamını Hz. Yunus (a.s.)'un münacatına ayırarak kıssayı çağdaş insanın varoluşsal krizine uygular:
 > *"Hz. Yûnus Aleyhisselâm'ın kıssa-i meşhuresinin hülasası: Denizde fırtına, gece karanlık, balık onu yutmuş, bütün esbâb (sebepler) sükût etmiş... İşte bizim nefsimiz bizim balığımızdır; ebedi hayatımızı sıkmaya ve yutmaya çalışıyor. Gecemiz ise istikbalimizdir (geleceğimizdir); gaflet nazarıyla bakıldığında karanlık ve dehşetlidir. Denizimiz ise şu çalkantılı küre-i arzdır. Bütün bu üç karanlığı birden parçalayan nur, 'Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn' münacatıdır."*

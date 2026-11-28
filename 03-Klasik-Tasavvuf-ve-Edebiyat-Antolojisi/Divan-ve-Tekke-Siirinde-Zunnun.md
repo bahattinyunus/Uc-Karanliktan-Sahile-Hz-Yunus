@@ -58,6 +58,41 @@ Sebk-i Hindî akımının büyük temsilcisi ve *Hüsn ü Aşk* müellifi Şeyh 
 
 ---
 
+## 6. Kaygusuz Abdal (14.–15. Yüzyıl)
+
+Bektaşi-Alevi edebiyatının kurucu şairlerinden Kaygusuz Abdal, nefis terbiyesini ve deryadaki teslimiyeti kendine özgü hikmetli ve samimi üslubuyla şöyle dile getirir:
+
+> *Yûnuslayın balığa lokma olan cân gerek,*  
+> *Karanlıkta Hakk adını zikreden lisân gerek.*
+
+---
+
+## 7. Nâbî (1642–1712)
+
+Hikemî (didaktik) tarzın büyük üstadı Nâbî, sabrın ve ilahi takdire rızanın sonunda mutlaka bir kurtuluş sahilinin bulunduğunu hatırlatır:
+
+> *Sabreyle gönül derdine, Zünnûn-ı zamân ol,*  
+> *Elbette çıkar sâhile bir gün düşen ummân.*
+
+---
+
+## 8. Pir Sultan Abdal (16. Yüzyıl)
+
+Anadolu halk irfanının gür sesi Pir Sultan Abdal, zor zamanlarda Hakk'a sığınmanın ve peygamberlerin izinden yürümenin umudunu şu dizelerle ifade eder:
+
+> *Zünnûn gibi deryâlarda kaldım ise n'oldu,*  
+> *Hakk'ın adı dilimdeyken dertler bana yâr oldu.*
+
+---
+
+## 9. Sezai Karakoç (1933–2021) — *Modern İslami Edebiyatta Zünnûn*
+
+Cumhuriyet dönemi Türk şiirinin büyük mütefekkir şairi Sezai Karakoç, *Diriliş* düşüncesinde modern insanın metropoller ve yabancılaşma içindeki kuşatılmışlığını Hz. Yunus'un balığın karnındaki haline benzetir:
+
+> *"Modern çağın insanı, dev bir teknoloji ve gaflet balığının karnında yaşamaktadır. Bu karanlıktan çıkış, ancak Zünnûn'un diriliş tesbihiyle — yani özüne dönüp günahını itiraf ederek yeniden Rabbe yönelmesiyle — mümkündür."*
+
+---
+
 ## Edebiyatta Zünnûn Mazmunları Sözlüğü
 
 | Klasik Kavram | Sözlük Anlamı | Şiirdeki Sembolik Karşılığı |

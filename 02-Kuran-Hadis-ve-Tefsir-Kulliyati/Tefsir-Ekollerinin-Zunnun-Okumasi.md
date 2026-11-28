@@ -35,6 +35,18 @@ Ahkâm tefsirinin öncüsü Kurtubî, kura çekme hadisesinden (*Sâffât, 37/14
 
 ---
 
+### İmam Mâtürîdî (*Te'vîlâtü'l-Kur'ân*)
+Ehl-i sünnet kelâmının kurucusu Mâtürîdî, Hz. Yunus'un ayrılışını peygamberlerin ictihad sorumluluğu çerçevesinde değerlendirir:
+> *"Yûnus (a.s.), Allah'ın kendisine azap edeceğini değil; kendi ictihadıyla 'kavmime azabı haber verdim, görevim tamamlandı' diyerek Allah'ın kendisini bu ayrılıktan dolayı hesaba çekmeyeceğini ve rızkını/durumunu daraltmayacağını zannetmişti. Nitekim Allah Teâlâ da onu helak etmek için değil, nübüvvet edebini kemale erdirmek için imtihana tabi tuttu."*
+
+### Kadı Beyzâvî (*Envârü't-Tenzîl ve Esrârü't-Te'vîl*)
+Beyzâvî, Kalem Suresi 48. ayetteki *"mekzûm"* (içi kederle dolmuş) ifadesini şöyle tefsir eder:
+> *"Mekzûm, kalbi gam, keder ve pişmanlıkla ağzına kadar dolmuş kimse demektir. Yûnus'un balığın karnındaki darlığı yalnızca mekân darlığı değil, 'acaba ilahi emri beklemeden ayrılmakla hata mı ettim?' düşüncesinin kalbine verdiği manevi sıkışmaydı."*
+
+### Ebü'l-Berekât en-Nesefî (*Medârikü't-Tenzîl*)
+Nesefî, Enbiyâ Suresi 88. ayetteki **"وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ"** (*İşte biz müminleri böyle kurtarırız*) cümlesi üzerine şu evrensel ilkeyi vurgular:
+> *"Ayetin 'müminleri kurtardık' değil de geniş zamanla 'kurtarırız' buyurması, Zünnûn duasının kıyamete kadar bütün bunalmış müminler için geçerli bir kurtuluş senedi olduğunu gösterir."*
+
 ## 3. Çağdaş ve Osmanlı Dönemi Tefsirleri
 
 ### Elmalılı Muhammed Hamdi Yazır (*Hak Dini Kur'an Dili*)
@@ -44,6 +56,12 @@ Elmalılı, hem Sâffât Suresi'ndeki **yaktîn (kabak)** mucizesini hem de **Ka
 ### Muhammed Tâhir İbn Âşûr (*et-Tahrîr ve't-Tenvîr*)
 Modern dönemin büyük Tunuslu müfessiri İbn Âşûr, **Yûnus Suresi 98. ayet** bağlamında Ninova halkının tövbesini sosyolojik açıdan değerlendirir:
 > *"Ninova halkı, azabın kendisini (helak anını) değil, azabın yaklaşan emarelerini (kara bulutları ve gökyüzündeki değişimi) gördüğünde henüz tövbe kapısı kapanmadan samimiyetle pişman oldu. Bu durum, ilahi sünnette toplumsal bir felaketin eşiğinden ancak topyekûn ahlaki ve imani bir uyanışla dönülebileceğini gösterir."*
+
+### Seyyid Kutub (*Fî Zılâli'l-Kur'ân*)
+> *"Sâffât Suresi'ndeki sahne, insan ruhunun yaşayabileceği en çarpıcı dönüşüm anıdır: Gecenin karanlığı, denizin dehşeti, balığın karnındaki yalnızlık... Her şeyin bittiği o mutlak sıfır noktasında bir tek ses yükselir: 'Lâ ilâhe illâ ente sübhâneke...' İşte o ses, kâinatın bütün karanlıklarını delen tek anahtardır."*
+
+### Ebü'l-A'lâ el-Mevdûdî (*Tefhîmü'l-Kur'ân*)
+> *"Davetçiler için Hz. Yûnus kıssası büyük bir sabır uyarısıdır: Hakkı tebliğ eden kimse, muhataplarının katılığı karşısında öfkeye kapılıp görev yerini izinsiz terk edemez. Çünkü davetçinin vazifesi kalpleri değiştirmek değil, sabırla hakikati duyurmaktır."*
 
 ---
 

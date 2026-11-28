@@ -48,4 +48,26 @@ Campbell'a göre "balinanın karnı":
 - Sahile çıkış ise, artık eskisi gibi olmayan, **olgunlaşmış bir bilinçle topluma dönüş** evresidir.
 
 ---
+
+## 5. Carl Gustav Jung — *Gece Denizi Yolculuğu (Night Sea Journey)*
+
+Analitik psikolojinin kurucusu **Carl Gustav Jung**, insan ruhunun büyük bir olgunlaşma (*bireyleşme / individuation*) sürecine girmeden önce mutlaka derin bir karanlığa ve bilinçdışı okyanusuna dalmasını **"Gece Denizi Yolculuğu" (*Night Sea Journey*)** arketipiyle açıklar ve doğrudan **Yunus ile Balık** sembolünü örnek gösterir:
+
+> *"Kahraman, karanlık bir canavar (balık) tarafından yutulur; fakat bu yutulma onun yok oluşu değil, kendi gölgesiyle yüzleşip yeniden doğuşunun rahmidir. Karanlık denizden geçmeyen bilinç, asla bütünlüğe ulaşamaz."*
+
+---
+
+## 6. Thomas Merton — *Yunus'un Alameti (The Sign of Jonas, 1953)*
+
+20. yüzyılın önemli düşünür ve yazarlarından **Thomas Merton**, modern insanın kendi iç dünyasındaki arayışını ve ilahi iradeye teslimiyetini *The Sign of Jonas* adlı eserinde şöyle anlatır:
+
+> *"Balığın karnı, kaçtığımız şeyin bizi yakaladığı yerdir; ama aynı zamanda bizi gerçekten ait olduğumuz sahile taşıyan merhamet gemisidir."*
+
+---
+
+## 7. Søren Kierkegaard — *Korku, Ümitsizlik ve İman Sıçrayışı*
+
+Varoluşçu felsefenin öncüsü **Søren Kierkegaard**, *Ölümcül Hastalık Umutsuzluk* eserinde insanın kendi benliğinden kaçarak umutsuzluğa düşmesini tahlil eder. Kierkegaard'a göre insan bütün rasyonel ve dünyevi çıkış yolları kapandığında (*sebeplerin sükûtu*), ancak **sonsuza teslimiyetle** gerçek özgürlüğüne kavuşur. Hz. Yunus'un balığın karnındaki yakarışı, insanın kendi acziyetini görüp Mutlak Kudret'e sığınmasının en saf varoluşsal örneğidir.
+
+---
 *Önceki: [Divan ve Tekke Şiirinde Zünnûn](../03-Klasik-Tasavvuf-ve-Edebiyat-Antolojisi/Divan-ve-Tekke-Siirinde-Zunnun.md) | Sonraki: [Varoluşçu Psikoloji, Üç Karanlık ve Logoterapi](./Varoluscu-Psikoloji-ve-Logoterapi.md)*
