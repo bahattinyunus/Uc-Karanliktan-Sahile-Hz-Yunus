@@ -1,5 +1,7 @@
 # 📜 Kısas-ı Enbiya ve Klasik İslam Tarih Metinlerinde Hz. Yunus
 
+![Fırtınalı Deniz ve Gemi](../assets/firtinali-deniz-ve-gemi.jpg)
+
 Klasik İslam tarihçiliği ve *Kısas-ı Enbiya* geleneği, Kur'an-ı Kerim'in özlü ve hikmetli anlatımını tarihsel ayrıntılar, rivayet zincirleri ve ibret tablolarıyla zenginleştirir. Aşağıda İslam kültür havzasının dört temel eserinden derlenen Zünnûn anlatıları yer almaktadır.
 
 ---

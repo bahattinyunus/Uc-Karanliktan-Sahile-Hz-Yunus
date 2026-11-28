@@ -19,6 +19,16 @@ Hz. Yunus (a.s.), balığın karnından kurtulduğunda **sâkîm** (*hasta, bitk
 
 ## 2. Yaktîn Rehabilitasyon Modelinin 4 Aşaması
 
+```mermaid
+stateDiagram-v2
+    [*] --> Kriz: Üç Karanlık / Tükenmişlik
+    Kriz --> Sahil: 1. Acil Kurtuluş ve Durma
+    Sahil --> Kabul: 2. Hassasiyeti Kabul Etmek (Sâkîm)
+    Kabul --> Yaktin: 3. Korunaklı İyileşme (Yaktîn Gölgesi)
+    Yaktin --> Donus: 4. Olgunlaşmış Bilinçle Ninova'ya Dönüş
+    Donus --> [*]
+```
+
 Büyük bir kriz, ağır bir başarısızlık, tükenmişlik (*burnout*) veya derin bir travma yaşayan her birey ve lider için kıssadan çıkarılabilecek 4 aşamalı iyileşme modeli:
 
 | Aşama | Kıssadaki Karşılığı | Modern Hayat ve Liderlikte Uygulaması |
@@ -49,4 +59,4 @@ Kıssanın en güçlü tamamlayıcı halkası **dönüştür**:
 3. **Kendi "Yaktîn"im ne?** Zorlu bir süreçten çıktığımda ruhumu ve bedenimi sağlıklı biçimde toparlayacak helal ve dingin iyileşme alanlarım neler?
 
 ---
-*Önceki: [Fevrilik, Sabır ve Kriz Yönetimi](./Fevrilik-Sabir-ve-Kriz-Yonetimi.md) | Ana Sayfa: [README.md](../README.md)*
+*Önceki: [Fevrilik, Sabır ve Kriz Yönetimi](./Fevrilik-Sabir-ve-Kriz-Yonetimi.md) | Sonraki: [7 Günlük Tefekkür ve Öz Değerlendirme Atölyesi](./Tefekkur-ve-Oz-Degerlendirme-Atolyesi.md)*

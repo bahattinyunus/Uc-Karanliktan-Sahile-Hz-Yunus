@@ -19,6 +19,28 @@ Enbiyâ Suresi 87. ayette geçen **"فِي الظُّلُمَاتِ"** (*fi'z-zu
 ### B. Psikolojik ve Varoluşsal Üç Karanlık
 Modern insan, fiziksel olarak bir balığın karnında olmasa da ağır kriz, depresyon ve tükenmişlik dönemlerinde bu üç karanlığın tam karşılığı olan bir zihinsel kuşatma yaşar:
 
+```mermaid
+flowchart LR
+    subgraph Fiziksel["Fiziksel Üç Karanlık"]
+        F1["Gece Karanlığı"]
+        F2["Deniz Derinliği"]
+        F3["Balığın Karnı"]
+    end
+    subgraph Varolussal["Varoluşsal Üç Karanlık"]
+        V1["Geleceğin Belirsizliği"]
+        V2["Geçmişin Pişmanlığı"]
+        V3["Şimdiki Zamanın Darlığı"]
+    end
+    subgraph Kurtulus["Zünnûn Tesbihi (Kurtuluş)"]
+        K1["Lâ ilâhe illâ ente\n(Mutlak Tevekkül)"]
+        K2["İnnî küntü mine'z-zâlimîn\n(Samimi İtiraf)"]
+        K3["Sübhâneke\n(Hikmete Rıza & Tenzih)"]
+    end
+    F1 --> V1 --> K1
+    F2 --> V2 --> K2
+    F3 --> V3 --> K3
+```
+
 | Katman | Varoluşsal Karanlık | Psikolojik Tezahürü | Çıkış Anahtarı |
 | :--- | :--- | :--- | :--- |
 | **1. Karanlık** | **Geçmişin Karanlığı** | Pişmanlıklar, telafisi imkânsız görünen hatalar, *"keşke"* döngüsü. | **Samimi İtiraf & Sorumluluk:** Hatayı inkâr etmeden kabul edip ders çıkarmak (*İnnî küntü mine'z-zâlimîn*). |

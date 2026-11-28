@@ -59,4 +59,4 @@ Modern dönemin büyük Tunuslu müfessiri İbn Âşûr, **Yûnus Suresi 98. aye
 | **İbn Âşûr** | *et-Tahrîr* | Sosyoloji & Tövbe | Toplu çöküşten kurtuluş, vakit geçmeden yapılan toplu ahlaki dönüşümle mümkündür. |
 
 ---
-*Önceki: [Sahih Hadisler ve Sened Analizleri](./Sahih-Hadisler-ve-Sened-Analizleri.md) | Sonraki: [Kısas-ı Enbiya ve Tarih Metinleri](../03-Klasik-Tasavvuf-ve-Edebiyat-Antolojisi/Kisas-i-Enbiya-ve-Tarih-Metinleri.md)*
+*Önceki: [Sahih Hadisler ve Sened Analizleri](./Sahih-Hadisler-ve-Sened-Analizleri.md) | Sonraki: [Zünnûn Duasının Anatomisi ve Arapça Metinler](./Zunnun-Duasi-Anatomisi-ve-Arapca-Metinler.md)*
